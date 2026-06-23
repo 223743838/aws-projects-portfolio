@@ -1,0 +1,7 @@
+.env
+*.log
+.DS_Store
+node_modules/
+.aws/
+__pycache__/
+*.zip
